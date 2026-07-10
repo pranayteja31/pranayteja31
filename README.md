@@ -1,14 +1,14 @@
 # Hey there! 👋 I'm Pranay Teja
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=F7B731&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Python+Enthusiast;AI+%26+ML+Explorer;Open+Source+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=F7B731&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Python+Enthusiast;AI+%26+ML;Web+Developer" alt="Typing SVG" />
 </div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a passionate developer who loves building innovative solutions with **Python**, **JavaScript**, and **TypeScript**. I'm enthusiastic about **AI/ML**, **web development**, and **open-source projects**. Currently exploring the intersection of AI and automation to create meaningful applications.
+I'm a passionate developer who loves building innovative solutions with **Python**, **JavaScript**, and **TypeScript**. I'm enthusiastic about **AI/ML**, **web development**, and **open-source projects**.
 
 - 🔭 Working on exciting projects combining AI and practical applications
 - 🌱 Always learning new technologies and best practices
@@ -81,6 +81,7 @@ I love collaborating on interesting projects and sharing knowledge. Feel free to
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://pranayteja31.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranayteja31)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
