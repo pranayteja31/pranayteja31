@@ -57,17 +57,9 @@ I'm a passionate developer who loves building innovative solutions with **Python
 
 <div align="center">
 
-### 🔥 Contribution Streak
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pranayteja31&theme=tokyonight&fire=DD2727)](https://github.com/pranayteja31)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranayteja31&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117)](https://github.com/pranayteja31)
 
-### 💻 Language Distribution
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pranayteja31&layout=compact&theme=tokyonight&card_width=445)](https://github.com/pranayteja31)
-
-### 📈 Overall GitHub Stats
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranayteja31&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/pranayteja31)
-
-### 🏆 GitHub Activity
-[![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=pranayteja31&theme=tokyo-night&hide_border=true)](https://github.com/pranayteja31)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranayteja31&layout=compact&theme=tokyonight&bg_color=0d1117)](https://github.com/pranayteja31)
 
 </div>
 
