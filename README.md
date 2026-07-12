@@ -1,7 +1,7 @@
 # Hey there! 👋 I'm Pranay Teja
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=F7B731&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Python+Enthusiast;AI+%26+ML;Web+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=F7B731&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Python+Enthusiast;AI+%2FML+Innovator;Open+Source+Contributor" alt="Typing SVG" />
 </div>
 
 ---
@@ -56,10 +56,18 @@ I'm a passionate developer who loves building innovative solutions with **Python
 ## 📊 GitHub Stats
 
 <div align="center">
-  
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pranayteja31&theme=tokyonight)](https://github.com/pranayteja31)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pranayteja31&layout=compact&theme=tokyonight)](https://github.com/pranayteja31)
+### 🔥 Contribution Streak
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pranayteja31&theme=tokyonight&fire=DD2727)](https://github.com/pranayteja31)
+
+### 💻 Language Distribution
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pranayteja31&layout=compact&theme=tokyonight&card_width=445)](https://github.com/pranayteja31)
+
+### 📈 Overall GitHub Stats
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranayteja31&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true)](https://github.com/pranayteja31)
+
+### 🏆 GitHub Activity
+[![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=pranayteja31&theme=tokyo-night&hide_border=true)](https://github.com/pranayteja31)
 
 </div>
 
