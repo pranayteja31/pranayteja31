@@ -57,9 +57,9 @@ I'm a passionate developer who loves building innovative solutions with **Python
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranayteja31&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1117)](https://github.com/pranayteja31)
+[![Pranay's GitHub Stats](https://img.shields.io/badge/GitHub%20Profile-000?logo=github&logoColor=white&labelColor=000&style=for-the-badge)](https://github.com/pranayteja31)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranayteja31&layout=compact&theme=tokyonight&bg_color=0d1117)](https://github.com/pranayteja31)
+**View my profile for live GitHub stats, contributions, and activity graph →** [github.com/pranayteja31](https://github.com/pranayteja31)
 
 </div>
 
